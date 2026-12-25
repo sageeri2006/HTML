@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #493b78;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        nav {
+            background: #302650;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            max-width: 800px;
+            margin: 25px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #493b78;
+            margin-bottom: 15px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #e8e1ff;
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 20px;
+        }
+
+        button {
+            background: #493b78;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #302650;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 27px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            section {
+                margin: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Hello, I'm Your Name</h1>
+        <p>BCA Student | Python Learner | Future Developer</p>
+        <button onclick="showMessage()">Know More</button>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am a BCA student interested in technology,
+            programming and AI development.
+            I enjoy learning new skills and creating projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>MySQL</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <p>1. Simple Python Programs</p>
+        <p>2. Personal Landing Page</p>
+        <p>3. Basic AI Chatbot</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: yourmail@example.com</p>
+        <button onclick="contactMe()">Contact Me</button>
+    </section>
+
+    <footer>
+        <p>© 2026 My Personal Website</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Welcome to my personal website!");
+        }
+
+        function contactMe() {
+            alert("Thank you for visiting my website!");
+        }
+    </script>
+
+</body>
+</html>
